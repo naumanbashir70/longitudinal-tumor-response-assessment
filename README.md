@@ -1,4 +1,4 @@
-# tumor-size-dynamics
+# Longitudinal-Tumor-Response-Assessment
 <div align="center">
 
 # TRACK, MEASURE, EVALUATE: A CLINICALLY ALIGNED PIPELINE FOR AUTOMATIC RADIOTHERAPY RESPONSE ASSESSMENT IN BRAIN TUMORS
